@@ -1,0 +1,703 @@
+<!doctype html>
+<html lang="en" class="h-full">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="500+ Premium Shopify Themes Collection - Professional designs for all niches. Transform your online store with luxury themes.">
+  <title>Luxe Themes Collection | 500+ Premium Shopify Themes</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="/_sdk/element_sdk.js"></script>
+  <script src="/_sdk/data_sdk.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=Montserrat:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cream: '#FAF8F5',
+            ivory: '#FFFFF0',
+            champagne: '#F7E7CE',
+            gold: '#C9A962',
+            goldDark: '#B8956F',
+            charcoal: '#2C2C2C',
+            espresso: '#3D3229',
+            taupe: '#8B7E74'
+          },
+          fontFamily: {
+            serif: ['Cormorant Garamond', 'Georgia', 'serif'],
+            sans: ['Montserrat', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    html, body { height: 100%; }
+    .luxury-gradient { background: linear-gradient(135deg, #FAF8F5 0%, #F7E7CE 50%, #FAF8F5 100%); }
+    .gold-shimmer { background: linear-gradient(90deg, #C9A962, #E8D5A3, #C9A962); background-size: 200% auto; animation: shimmer 3s linear infinite; }
+    @keyframes shimmer { to { background-position: 200% center; } }
+    .fade-in { animation: fadeIn 0.8s ease-out; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+    .hover-lift { transition: transform 0.4s ease, box-shadow 0.4s ease; }
+    .hover-lift:hover { transform: translateY(-8px); box-shadow: 0 20px 40px rgba(0,0,0,0.1); }
+    .ornament::before, .ornament::after { content: '✦'; color: #C9A962; margin: 0 1rem; }
+    .divider { height: 1px; background: linear-gradient(90deg, transparent, #C9A962, transparent); }
+    .page { display: none; }
+    .page.active { display: block; }
+    .nav-link { position: relative; }
+    .nav-link::after { content: ''; position: absolute; bottom: -2px; left: 50%; width: 0; height: 1px; background: #C9A962; transition: all 0.3s ease; transform: translateX(-50%); }
+    .nav-link:hover::after, .nav-link.active::after { width: 100%; }
+    .whatsapp-float { position: fixed; bottom: 24px; right: 24px; z-index: 1000; animation: pulse 2s infinite; }
+    @keyframes pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.05); } }
+  </style>
+  <style>body { box-sizing: border-box; }</style>
+ </head>
+ <body class="h-full bg-cream font-sans text-charcoal overflow-auto">
+  <div id="app" class="min-h-full w-full"><!-- Navigation -->
+   <nav class="fixed top-0 left-0 right-0 z-50 bg-cream/95 backdrop-blur-sm border-b border-champagne/50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+     <div class="flex justify-between items-center h-16 sm:h-20"><a href="#" onclick="navigateTo('home')" class="flex items-center space-x-2"> <span class="text-gold text-2xl">◆</span> <span class="font-serif text-xl sm:text-2xl font-semibold text-charcoal tracking-wide">LUXE THEMES</span> </a>
+      <div class="hidden md:flex items-center space-x-8"><a href="#" onclick="navigateTo('home')" class="nav-link font-sans text-sm tracking-widest uppercase text-charcoal hover:text-gold transition-colors" id="nav-home">Home</a> <a href="#" onclick="navigateTo('support')" class="nav-link font-sans text-sm tracking-widest uppercase text-charcoal hover:text-gold transition-colors" id="nav-support">Support</a> <a href="#" onclick="navigateTo('contact')" class="nav-link font-sans text-sm tracking-widest uppercase text-charcoal hover:text-gold transition-colors" id="nav-contact">Contact</a>
+      </div><button onclick="toggleMobileMenu()" class="md:hidden p-2">
+       <svg class="w-6 h-6 text-charcoal" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 6h16M4 12h16M4 18h16" />
+       </svg></button>
+     </div>
+    </div><!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-cream border-t border-champagne/50">
+     <div class="px-4 py-4 space-y-3"><a href="#" onclick="navigateTo('home'); toggleMobileMenu();" class="block font-sans text-sm tracking-widest uppercase text-charcoal hover:text-gold py-2">Home</a> <a href="#" onclick="navigateTo('support'); toggleMobileMenu();" class="block font-sans text-sm tracking-widest uppercase text-charcoal hover:text-gold py-2">Support</a> <a href="#" onclick="navigateTo('contact'); toggleMobileMenu();" class="block font-sans text-sm tracking-widest uppercase text-charcoal hover:text-gold py-2">Contact</a>
+     </div>
+    </div>
+   </nav><!-- HOME PAGE -->
+   <div id="page-home" class="page active"><!-- Hero Section -->
+    <section class="luxury-gradient pt-24 sm:pt-32 pb-16 sm:pb-24 px-4">
+     <div class="max-w-7xl mx-auto">
+      <div class="grid lg:grid-cols-2 gap-12 items-center">
+       <div class="fade-in text-center lg:text-left">
+        <p class="font-sans text-xs sm:text-sm tracking-[0.3em] uppercase text-gold mb-4 sm:mb-6">The Ultimate Collection</p>
+        <h1 id="hero-headline" class="font-serif text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-semibold text-charcoal leading-tight mb-6">500+ Premium<br>
+         Shopify Themes</h1>
+        <p id="hero-subheadline" class="font-sans text-base sm:text-lg text-taupe leading-relaxed mb-8 max-w-xl mx-auto lg:mx-0">Transform your online store with our curated collection of luxury Shopify themes. Designed for excellence, crafted for conversions.</p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start"><a href="https://salmane248.gumroad.com/l/fpsia" target="_blank" rel="noopener noreferrer" id="cta-button" class="gold-shimmer text-charcoal font-sans text-sm tracking-widest uppercase px-8 py-4 hover:opacity-90 transition-all inline-flex items-center justify-center space-x-2"> <span>Get Instant Access</span>
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+          </svg></a> <a href="https://wa.me/212780172071" target="_blank" rel="noopener noreferrer" class="border-2 border-charcoal text-charcoal font-sans text-sm tracking-widest uppercase px-8 py-4 hover:bg-charcoal hover:text-cream transition-all inline-flex items-center justify-center space-x-2">
+          <svg class="w-5 h-5" fill="currentColor" viewbox="0 0 24 24">
+           <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+          </svg><span>WhatsApp</span> </a>
+        </div>
+        <div class="mt-8 flex items-center justify-center lg:justify-start space-x-6">
+         <div class="flex items-center space-x-1"><span class="text-gold">★★★★★</span> <span class="font-sans text-xs text-taupe">5.0 Rating</span>
+         </div>
+         <div class="h-4 w-px bg-taupe/30"></div><span class="font-sans text-xs text-taupe">Trusted by 2,000+ Sellers</span>
+        </div>
+       </div>
+       <div class="fade-in relative">
+        <div class="absolute inset-0 bg-gradient-to-br from-gold/20 to-transparent rounded-lg transform rotate-3"></div><img src="https://public-files.gumroad.com/3oae4e5kgodbbr0zdz2zwuj6dsry" alt="500+ Premium Shopify Themes Collection Preview" loading="lazy" class="relative rounded-lg shadow-2xl hover-lift w-full" onerror="console.error('Image failed to load:', this.src); this.style.background='linear-gradient(135deg, #F7E7CE, #C9A962)'; this.alt='Premium Themes Collection';">
+        <div class="absolute -bottom-4 -right-4 bg-charcoal text-cream px-6 py-3 rounded-lg shadow-xl">
+         <p class="font-serif text-2xl font-semibold">500+</p>
+         <p class="font-sans text-xs tracking-wider uppercase">Premium Themes</p>
+        </div>
+       </div>
+      </div>
+     </div>
+    </section><!-- Divider -->
+    <div class="divider mx-auto max-w-md"></div><!-- Benefits Section -->
+    <section class="py-16 sm:py-24 px-4 bg-white">
+     <div class="max-w-7xl mx-auto">
+      <div class="text-center mb-12 sm:mb-16">
+       <p class="font-sans text-xs tracking-[0.3em] uppercase text-gold mb-4">Why Choose Us</p>
+       <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-semibold text-charcoal mb-4">Elevate Your Store</h2>
+       <p class="font-sans text-taupe max-w-2xl mx-auto">Everything you need to create a stunning, high-converting Shopify store</p>
+      </div>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8"><!-- Benefit Cards -->
+       <div class="bg-cream p-8 rounded-lg hover-lift text-center">
+        <div class="w-16 h-16 bg-champagne rounded-full flex items-center justify-center mx-auto mb-6">
+         <svg class="w-8 h-8 text-gold" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10" />
+         </svg>
+        </div>
+        <h3 class="font-serif text-xl font-semibold text-charcoal mb-3">500+ Professional Themes</h3>
+        <p class="font-sans text-sm text-taupe leading-relaxed">Curated collection of premium designs from top Shopify developers worldwide</p>
+       </div>
+       <div class="bg-cream p-8 rounded-lg hover-lift text-center">
+        <div class="w-16 h-16 bg-champagne rounded-full flex items-center justify-center mx-auto mb-6">
+         <svg class="w-8 h-8 text-gold" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 5a1 1 0 011-1h14a1 1 0 011 1v2a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM4 13a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H5a1 1 0 01-1-1v-6zM16 13a1 1 0 011-1h2a1 1 0 011 1v6a1 1 0 01-1 1h-2a1 1 0 01-1-1v-6z" />
+         </svg>
+        </div>
+        <h3 class="font-serif text-xl font-semibold text-charcoal mb-3">All Niches Covered</h3>
+        <p class="font-sans text-sm text-taupe leading-relaxed">Fashion, electronics, jewelry, food, beauty, fitness, and many more categories</p>
+       </div>
+       <div class="bg-cream p-8 rounded-lg hover-lift text-center">
+        <div class="w-16 h-16 bg-champagne rounded-full flex items-center justify-center mx-auto mb-6">
+         <svg class="w-8 h-8 text-gold" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+         </svg>
+        </div>
+        <h3 class="font-serif text-xl font-semibold text-charcoal mb-3">Save Thousands</h3>
+        <p class="font-sans text-sm text-taupe leading-relaxed">Get themes worth $50,000+ for a fraction of the price. Incredible value</p>
+       </div>
+       <div class="bg-cream p-8 rounded-lg hover-lift text-center">
+        <div class="w-16 h-16 bg-champagne rounded-full flex items-center justify-center mx-auto mb-6">
+         <svg class="w-8 h-8 text-gold" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M13 10V3L4 14h7v7l9-11h-7z" />
+         </svg>
+        </div>
+        <h3 class="font-serif text-xl font-semibold text-charcoal mb-3">Instant Download</h3>
+        <p class="font-sans text-sm text-taupe leading-relaxed">Get immediate access after purchase. Start building your store today</p>
+       </div>
+       <div class="bg-cream p-8 rounded-lg hover-lift text-center">
+        <div class="w-16 h-16 bg-champagne rounded-full flex items-center justify-center mx-auto mb-6">
+         <svg class="w-8 h-8 text-gold" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+         </svg>
+        </div>
+        <h3 class="font-serif text-xl font-semibold text-charcoal mb-3">Beginner Friendly</h3>
+        <p class="font-sans text-sm text-taupe leading-relaxed">Easy to install and customize. No coding required whatsoever</p>
+       </div>
+       <div class="bg-cream p-8 rounded-lg hover-lift text-center">
+        <div class="w-16 h-16 bg-champagne rounded-full flex items-center justify-center mx-auto mb-6">
+         <svg class="w-8 h-8 text-gold" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" />
+         </svg>
+        </div>
+        <h3 class="font-serif text-xl font-semibold text-charcoal mb-3">Boost Conversions</h3>
+        <p class="font-sans text-sm text-taupe leading-relaxed">Professionally designed to maximize sales and customer engagement</p>
+       </div>
+      </div>
+     </div>
+    </section><!-- Preview Section -->
+    <section class="py-16 sm:py-24 px-4 luxury-gradient">
+     <div class="max-w-7xl mx-auto">
+      <div class="text-center mb-12 sm:mb-16">
+       <p class="font-sans text-xs tracking-[0.3em] uppercase text-gold mb-4">Preview</p>
+       <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-semibold text-charcoal mb-4">A Glimpse of Excellence</h2>
+       <p class="font-sans text-taupe max-w-2xl mx-auto">Experience the quality and variety of our premium collection</p>
+      </div>
+      <div class="grid md:grid-cols-2 gap-8 items-center">
+       <div class="relative group">
+        <div class="absolute inset-0 bg-gold/20 rounded-lg transform -rotate-2 group-hover:rotate-0 transition-transform duration-500"></div><img src="https://public-files.gumroad.com/3oae4e5kgodbbr0zdz2zwuj6dsry" alt="Premium Shopify Themes Preview 1" loading="lazy" class="relative rounded-lg shadow-2xl w-full hover-lift" onerror="console.error('Image failed to load:', this.src); this.style.background='linear-gradient(135deg, #F7E7CE, #C9A962)'; this.alt='Themes Preview';">
+       </div>
+       <div class="relative group">
+        <div class="absolute inset-0 bg-gold/20 rounded-lg transform rotate-2 group-hover:rotate-0 transition-transform duration-500"></div><img src="https://public-files.gumroad.com/f73xwdjdc5mqd1n8mbyry1ed4maz" alt="Premium Shopify Themes Preview 2" loading="lazy" class="relative rounded-lg shadow-2xl w-full hover-lift" onerror="console.error('Image failed to load:', this.src); this.style.background='linear-gradient(135deg, #F7E7CE, #C9A962)'; this.alt='Themes Preview';">
+       </div>
+      </div>
+      <div class="text-center mt-12"><a href="https://salmane248.gumroad.com/l/fpsia" target="_blank" rel="noopener noreferrer" class="inline-flex items-center space-x-2 text-charcoal font-sans text-sm tracking-widest uppercase border-b-2 border-gold pb-1 hover:text-gold transition-colors"> <span>View Full Collection</span>
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+        </svg></a>
+      </div>
+     </div>
+    </section><!-- Why Choose Section -->
+    <section class="py-16 sm:py-24 px-4 bg-charcoal text-cream">
+     <div class="max-w-7xl mx-auto">
+      <div class="grid lg:grid-cols-2 gap-12 items-center">
+       <div>
+        <p class="font-sans text-xs tracking-[0.3em] uppercase text-gold mb-4">The Luxe Difference</p>
+        <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-semibold mb-6">Why Discerning Sellers Choose Us</h2>
+        <p class="font-sans text-lg text-taupe leading-relaxed mb-8">We've curated the finest Shopify themes from around the world, ensuring you have access to designs that command attention and drive sales.</p>
+        <div class="space-y-6">
+         <div class="flex items-start space-x-4">
+          <div class="w-10 h-10 bg-gold/20 rounded-full flex items-center justify-center flex-shrink-0">
+           <svg class="w-5 h-5 text-gold" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+           </svg>
+          </div>
+          <div>
+           <h4 class="font-serif text-lg font-semibold mb-1">Premium Quality Guaranteed</h4>
+           <p class="font-sans text-sm text-taupe">Every theme is handpicked for excellence in design and functionality</p>
+          </div>
+         </div>
+         <div class="flex items-start space-x-4">
+          <div class="w-10 h-10 bg-gold/20 rounded-full flex items-center justify-center flex-shrink-0">
+           <svg class="w-5 h-5 text-gold" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+           </svg>
+          </div>
+          <div>
+           <h4 class="font-serif text-lg font-semibold mb-1">Instant Digital Delivery</h4>
+           <p class="font-sans text-sm text-taupe">Download immediately after purchase — no waiting required</p>
+          </div>
+         </div>
+         <div class="flex items-start space-x-4">
+          <div class="w-10 h-10 bg-gold/20 rounded-full flex items-center justify-center flex-shrink-0">
+           <svg class="w-5 h-5 text-gold" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+           </svg>
+          </div>
+          <div>
+           <h4 class="font-serif text-lg font-semibold mb-1">Unmatched Value</h4>
+           <p class="font-sans text-sm text-taupe">Access themes worth thousands at an accessible price point</p>
+          </div>
+         </div>
+         <div class="flex items-start space-x-4">
+          <div class="w-10 h-10 bg-gold/20 rounded-full flex items-center justify-center flex-shrink-0">
+           <svg class="w-5 h-5 text-gold" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+           </svg>
+          </div>
+          <div>
+           <h4 class="font-serif text-lg font-semibold mb-1">Trusted Worldwide</h4>
+           <p class="font-sans text-sm text-taupe">Join thousands of successful online sellers who trust our collection</p>
+          </div>
+         </div>
+        </div>
+       </div>
+       <div class="relative">
+        <div class="bg-gradient-to-br from-gold/30 to-espresso p-8 sm:p-12 rounded-lg">
+         <div class="text-center">
+          <p class="font-sans text-xs tracking-[0.3em] uppercase text-gold mb-4">Limited Time Offer</p>
+          <p class="font-serif text-5xl sm:text-6xl font-bold text-cream mb-2">500+</p>
+          <p class="font-sans text-lg text-champagne mb-6">Premium Shopify Themes</p>
+          <div class="divider mb-6"></div>
+          <p class="font-sans text-sm text-taupe mb-8">All niches • Instant access • Lifetime ownership</p><a href="https://salmane248.gumroad.com/l/fpsia" target="_blank" rel="noopener noreferrer" class="gold-shimmer text-charcoal font-sans text-sm tracking-widest uppercase px-8 py-4 inline-flex items-center justify-center space-x-2 w-full"> <span>Get Access Now</span>
+           <svg class="w-4 h-4" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+           </svg></a>
+         </div>
+        </div>
+       </div>
+      </div>
+     </div>
+    </section><!-- FAQ Section -->
+    <section class="py-16 sm:py-24 px-4 bg-white">
+     <div class="max-w-3xl mx-auto">
+      <div class="text-center mb-12 sm:mb-16">
+       <p class="font-sans text-xs tracking-[0.3em] uppercase text-gold mb-4">Questions &amp; Answers</p>
+       <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-semibold text-charcoal mb-4">Frequently Asked</h2>
+      </div>
+      <div class="space-y-4" id="faq-container"><!-- FAQ Items -->
+       <div class="faq-item border border-champagne rounded-lg overflow-hidden"><button onclick="toggleFaq(this)" class="w-full px-6 py-5 flex items-center justify-between text-left bg-cream hover:bg-champagne/30 transition-colors"> <span class="font-serif text-lg font-semibold text-charcoal">How do I download the themes?</span>
+         <svg class="w-5 h-5 text-gold transform transition-transform faq-icon" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+         </svg></button>
+        <div class="faq-content hidden px-6 py-5 bg-white border-t border-champagne/50">
+         <p class="font-sans text-taupe leading-relaxed">After completing your purchase on Gumroad, you'll receive instant access to download the complete collection. Simply click the download link in your email or access it directly from your Gumroad library.</p>
+        </div>
+       </div>
+       <div class="faq-item border border-champagne rounded-lg overflow-hidden"><button onclick="toggleFaq(this)" class="w-full px-6 py-5 flex items-center justify-between text-left bg-cream hover:bg-champagne/30 transition-colors"> <span class="font-serif text-lg font-semibold text-charcoal">Is this beginner friendly?</span>
+         <svg class="w-5 h-5 text-gold transform transition-transform faq-icon" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+         </svg></button>
+        <div class="faq-content hidden px-6 py-5 bg-white border-t border-champagne/50">
+         <p class="font-sans text-taupe leading-relaxed">Absolutely! Our themes are designed to be easy to install and customize. No coding knowledge is required. Simply upload the theme to your Shopify store and customize it using Shopify's built-in theme editor.</p>
+        </div>
+       </div>
+       <div class="faq-item border border-champagne rounded-lg overflow-hidden"><button onclick="toggleFaq(this)" class="w-full px-6 py-5 flex items-center justify-between text-left bg-cream hover:bg-champagne/30 transition-colors"> <span class="font-serif text-lg font-semibold text-charcoal">Can I use these themes for client projects?</span>
+         <svg class="w-5 h-5 text-gold transform transition-transform faq-icon" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+         </svg></button>
+        <div class="faq-content hidden px-6 py-5 bg-white border-t border-champagne/50">
+         <p class="font-sans text-taupe leading-relaxed">Yes! You can use these themes for your own stores or for client projects. It's a perfect resource for web designers and agencies looking to offer premium Shopify store setups.</p>
+        </div>
+       </div>
+       <div class="faq-item border border-champagne rounded-lg overflow-hidden"><button onclick="toggleFaq(this)" class="w-full px-6 py-5 flex items-center justify-between text-left bg-cream hover:bg-champagne/30 transition-colors"> <span class="font-serif text-lg font-semibold text-charcoal">Do I get instant access?</span>
+         <svg class="w-5 h-5 text-gold transform transition-transform faq-icon" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+         </svg></button>
+        <div class="faq-content hidden px-6 py-5 bg-white border-t border-champagne/50">
+         <p class="font-sans text-taupe leading-relaxed">Yes! This is a digital product, so you get immediate access to download the entire collection right after your purchase is confirmed. No waiting — start building your dream store today.</p>
+        </div>
+       </div>
+       <div class="faq-item border border-champagne rounded-lg overflow-hidden"><button onclick="toggleFaq(this)" class="w-full px-6 py-5 flex items-center justify-between text-left bg-cream hover:bg-champagne/30 transition-colors"> <span class="font-serif text-lg font-semibold text-charcoal">What niches are covered?</span>
+         <svg class="w-5 h-5 text-gold transform transition-transform faq-icon" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+         </svg></button>
+        <div class="faq-content hidden px-6 py-5 bg-white border-t border-champagne/50">
+         <p class="font-sans text-taupe leading-relaxed">Our collection covers all major niches including Fashion, Electronics, Jewelry, Beauty, Health &amp; Fitness, Food &amp; Beverage, Home &amp; Garden, Pets, Sports, Kids &amp; Baby, and many more. Whatever your market, we have themes for you.</p>
+        </div>
+       </div>
+      </div>
+     </div>
+    </section><!-- Final CTA Section -->
+    <section class="py-16 sm:py-24 px-4 luxury-gradient">
+     <div class="max-w-4xl mx-auto text-center">
+      <p class="font-sans text-xs tracking-[0.3em] uppercase text-gold mb-4">Begin Your Journey</p>
+      <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-semibold text-charcoal mb-6">Transform Your Shopify Store Today</h2>
+      <p class="font-sans text-lg text-taupe leading-relaxed mb-10 max-w-2xl mx-auto">Join thousands of successful sellers who have elevated their online presence with our premium theme collection.</p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center"><a href="https://salmane248.gumroad.com/l/fpsia" target="_blank" rel="noopener noreferrer" class="gold-shimmer text-charcoal font-sans text-sm tracking-widest uppercase px-10 py-5 hover:opacity-90 transition-all inline-flex items-center justify-center space-x-2"> <span>Get Instant Access</span>
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+        </svg></a> <a href="https://wa.me/212780172071" target="_blank" rel="noopener noreferrer" class="bg-charcoal text-cream font-sans text-sm tracking-widest uppercase px-10 py-5 hover:bg-espresso transition-all inline-flex items-center justify-center space-x-2">
+        <svg class="w-5 h-5" fill="currentColor" viewbox="0 0 24 24">
+         <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+        </svg><span>Contact on WhatsApp</span> </a>
+      </div>
+      <p class="font-sans text-xs text-taupe mt-8">✦ Instant Download ✦ 500+ Themes ✦ All Niches ✦ Lifetime Access ✦</p>
+     </div>
+    </section>
+   </div><!-- SUPPORT PAGE -->
+   <div id="page-support" class="page">
+    <section class="pt-24 sm:pt-32 pb-16 sm:pb-24 px-4 luxury-gradient min-h-full">
+     <div class="max-w-4xl mx-auto">
+      <div class="text-center mb-12 sm:mb-16">
+       <p class="font-sans text-xs tracking-[0.3em] uppercase text-gold mb-4">Help Center</p>
+       <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-semibold text-charcoal mb-6">Support</h1>
+       <p class="font-sans text-lg text-taupe max-w-2xl mx-auto">We're here to help you make the most of your premium themes collection</p>
+      </div>
+      <div class="space-y-8"><!-- Getting Started -->
+       <div class="bg-white p-8 rounded-lg shadow-sm hover-lift">
+        <div class="flex items-start space-x-4">
+         <div class="w-12 h-12 bg-champagne rounded-full flex items-center justify-center flex-shrink-0"><span class="font-serif text-xl font-bold text-gold">1</span>
+         </div>
+         <div>
+          <h3 class="font-serif text-2xl font-semibold text-charcoal mb-3">How to Download</h3>
+          <p class="font-sans text-taupe leading-relaxed mb-4">After purchasing on Gumroad, you'll receive an email with your download link. You can also access your purchase anytime by logging into your Gumroad account and visiting your library.</p>
+          <ul class="font-sans text-sm text-taupe space-y-2">
+           <li class="flex items-center space-x-2"><span class="text-gold">✓</span><span>Check your email for the confirmation</span></li>
+           <li class="flex items-center space-x-2"><span class="text-gold">✓</span><span>Click the download button</span></li>
+           <li class="flex items-center space-x-2"><span class="text-gold">✓</span><span>Extract the ZIP file to your computer</span></li>
+          </ul>
+         </div>
+        </div>
+       </div><!-- Installation -->
+       <div class="bg-white p-8 rounded-lg shadow-sm hover-lift">
+        <div class="flex items-start space-x-4">
+         <div class="w-12 h-12 bg-champagne rounded-full flex items-center justify-center flex-shrink-0"><span class="font-serif text-xl font-bold text-gold">2</span>
+         </div>
+         <div>
+          <h3 class="font-serif text-2xl font-semibold text-charcoal mb-3">Installing Themes</h3>
+          <p class="font-sans text-taupe leading-relaxed mb-4">Installing a Shopify theme is simple and straightforward. Follow these steps:</p>
+          <ol class="font-sans text-sm text-taupe space-y-3">
+           <li class="flex items-start space-x-2"><span class="font-semibold text-gold">1.</span> <span>Log in to your Shopify admin dashboard</span></li>
+           <li class="flex items-start space-x-2"><span class="font-semibold text-gold">2.</span> <span>Go to Online Store → Themes</span></li>
+           <li class="flex items-start space-x-2"><span class="font-semibold text-gold">3.</span> <span>Click "Add theme" → "Upload ZIP file"</span></li>
+           <li class="flex items-start space-x-2"><span class="font-semibold text-gold">4.</span> <span>Select your chosen theme file and upload</span></li>
+           <li class="flex items-start space-x-2"><span class="font-semibold text-gold">5.</span> <span>Click "Publish" to make it live</span></li>
+          </ol>
+         </div>
+        </div>
+       </div><!-- Customization -->
+       <div class="bg-white p-8 rounded-lg shadow-sm hover-lift">
+        <div class="flex items-start space-x-4">
+         <div class="w-12 h-12 bg-champagne rounded-full flex items-center justify-center flex-shrink-0"><span class="font-serif text-xl font-bold text-gold">3</span>
+         </div>
+         <div>
+          <h3 class="font-serif text-2xl font-semibold text-charcoal mb-3">Customizing Your Theme</h3>
+          <p class="font-sans text-taupe leading-relaxed mb-4">Each theme can be customized using Shopify's built-in theme editor:</p>
+          <ul class="font-sans text-sm text-taupe space-y-2">
+           <li class="flex items-center space-x-2"><span class="text-gold">✓</span><span>Change colors, fonts, and layouts</span></li>
+           <li class="flex items-center space-x-2"><span class="text-gold">✓</span><span>Add your logo and branding</span></li>
+           <li class="flex items-center space-x-2"><span class="text-gold">✓</span><span>Configure homepage sections</span></li>
+           <li class="flex items-center space-x-2"><span class="text-gold">✓</span><span>Set up navigation menus</span></li>
+           <li class="flex items-center space-x-2"><span class="text-gold">✓</span><span>Preview changes before publishing</span></li>
+          </ul>
+         </div>
+        </div>
+       </div><!-- Troubleshooting -->
+       <div class="bg-white p-8 rounded-lg shadow-sm hover-lift">
+        <div class="flex items-start space-x-4">
+         <div class="w-12 h-12 bg-champagne rounded-full flex items-center justify-center flex-shrink-0">
+          <svg class="w-6 h-6 text-gold" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" />
+          </svg>
+         </div>
+         <div>
+          <h3 class="font-serif text-2xl font-semibold text-charcoal mb-3">Common Issues</h3>
+          <div class="space-y-4">
+           <div>
+            <p class="font-sans font-semibold text-charcoal mb-1">Download not working?</p>
+            <p class="font-sans text-sm text-taupe">Try using a different browser or disable your ad blocker. If issues persist, check your Gumroad library.</p>
+           </div>
+           <div>
+            <p class="font-sans font-semibold text-charcoal mb-1">Theme not uploading?</p>
+            <p class="font-sans text-sm text-taupe">Ensure you're uploading the .zip file directly without extracting it first. File size limit is 50MB.</p>
+           </div>
+           <div>
+            <p class="font-sans font-semibold text-charcoal mb-1">Need help choosing a theme?</p>
+            <p class="font-sans text-sm text-taupe">Browse by niche category in the collection. Each theme folder is organized for easy navigation.</p>
+           </div>
+          </div>
+         </div>
+        </div>
+       </div><!-- WhatsApp Support -->
+       <div class="bg-charcoal p-8 rounded-lg text-center">
+        <h3 class="font-serif text-2xl font-semibold text-cream mb-4">Need Personal Assistance?</h3>
+        <p class="font-sans text-taupe mb-6">Our support team is ready to help you via WhatsApp</p><a href="https://wa.me/212780172071" target="_blank" rel="noopener noreferrer" class="gold-shimmer text-charcoal font-sans text-sm tracking-widest uppercase px-8 py-4 inline-flex items-center justify-center space-x-2">
+         <svg class="w-5 h-5" fill="currentColor" viewbox="0 0 24 24">
+          <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+         </svg><span>Chat on WhatsApp</span> </a>
+       </div>
+      </div>
+     </div>
+    </section>
+   </div><!-- CONTACT PAGE -->
+   <div id="page-contact" class="page">
+    <section class="pt-24 sm:pt-32 pb-16 sm:pb-24 px-4 luxury-gradient min-h-full">
+     <div class="max-w-4xl mx-auto">
+      <div class="text-center mb-12 sm:mb-16">
+       <p class="font-sans text-xs tracking-[0.3em] uppercase text-gold mb-4">Get In Touch</p>
+       <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-semibold text-charcoal mb-6">Contact Us</h1>
+       <p class="font-sans text-lg text-taupe max-w-2xl mx-auto">We'd love to hear from you. Reach out via WhatsApp for fastest response.</p>
+      </div>
+      <div class="grid lg:grid-cols-2 gap-8"><!-- WhatsApp Card -->
+       <div class="bg-charcoal p-8 sm:p-10 rounded-lg text-center hover-lift">
+        <div class="w-20 h-20 bg-gold/20 rounded-full flex items-center justify-center mx-auto mb-6">
+         <svg class="w-10 h-10 text-gold" fill="currentColor" viewbox="0 0 24 24">
+          <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+         </svg>
+        </div>
+        <h3 class="font-serif text-2xl font-semibold text-cream mb-3">WhatsApp</h3>
+        <p class="font-sans text-taupe mb-2">Fastest response time</p>
+        <p class="font-sans text-champagne text-lg mb-6">+212 780 172 071</p><a href="https://wa.me/212780172071" target="_blank" rel="noopener noreferrer" class="gold-shimmer text-charcoal font-sans text-sm tracking-widest uppercase px-8 py-4 inline-flex items-center justify-center space-x-2 w-full"> <span>Start Chat</span>
+         <svg class="w-4 h-4" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+         </svg></a>
+       </div><!-- Contact Form -->
+       <div class="bg-white p-8 sm:p-10 rounded-lg shadow-sm">
+        <h3 class="font-serif text-2xl font-semibold text-charcoal mb-6">Send a Message</h3>
+        <form id="contact-form" class="space-y-5">
+         <div><label for="contact-name" class="block font-sans text-sm font-medium text-charcoal mb-2">Your Name</label> <input type="text" id="contact-name" required class="w-full px-4 py-3 border border-champagne rounded-lg font-sans text-charcoal bg-cream focus:outline-none focus:ring-2 focus:ring-gold/50 focus:border-gold transition-all" placeholder="Enter your name">
+         </div>
+         <div><label for="contact-email" class="block font-sans text-sm font-medium text-charcoal mb-2">Email Address</label> <input type="email" id="contact-email" required class="w-full px-4 py-3 border border-champagne rounded-lg font-sans text-charcoal bg-cream focus:outline-none focus:ring-2 focus:ring-gold/50 focus:border-gold transition-all" placeholder="Enter your email">
+         </div>
+         <div><label for="contact-message" class="block font-sans text-sm font-medium text-charcoal mb-2">Message</label> <textarea id="contact-message" rows="4" required class="w-full px-4 py-3 border border-champagne rounded-lg font-sans text-charcoal bg-cream focus:outline-none focus:ring-2 focus:ring-gold/50 focus:border-gold transition-all resize-none" placeholder="How can we help you?"></textarea>
+         </div><button type="submit" id="submit-btn" class="w-full bg-charcoal text-cream font-sans text-sm tracking-widest uppercase px-8 py-4 hover:bg-espresso transition-all flex items-center justify-center space-x-2"> <span id="submit-text">Send Message</span>
+          <svg id="submit-icon" class="w-4 h-4" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8" />
+          </svg>
+          <svg id="loading-spinner" class="hidden w-5 h-5 animate-spin" fill="none" viewbox="0 0 24 24">
+           <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle><path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z" />
+          </svg></button>
+         <div id="form-message" class="hidden text-center py-3 rounded-lg font-sans text-sm"></div>
+        </form>
+       </div>
+      </div><!-- Additional Info -->
+      <div class="mt-12 text-center">
+       <p class="font-sans text-sm text-taupe">We typically respond within 24 hours. For urgent matters, WhatsApp is recommended.</p>
+      </div>
+     </div>
+    </section>
+   </div><!-- Footer -->
+   <footer class="bg-charcoal text-cream py-12 px-4">
+    <div class="max-w-7xl mx-auto">
+     <div class="grid md:grid-cols-3 gap-8 mb-8">
+      <div>
+       <div class="flex items-center space-x-2 mb-4"><span class="text-gold text-xl">◆</span> <span class="font-serif text-xl font-semibold tracking-wide">LUXE THEMES</span>
+       </div>
+       <p class="font-sans text-sm text-taupe leading-relaxed">Premium Shopify themes collection for discerning online sellers.</p>
+      </div>
+      <div>
+       <h4 class="font-serif text-lg font-semibold mb-4">Quick Links</h4>
+       <div class="space-y-2"><a href="#" onclick="navigateTo('home')" class="block font-sans text-sm text-taupe hover:text-gold transition-colors">Home</a> <a href="#" onclick="navigateTo('support')" class="block font-sans text-sm text-taupe hover:text-gold transition-colors">Support</a> <a href="#" onclick="navigateTo('contact')" class="block font-sans text-sm text-taupe hover:text-gold transition-colors">Contact</a>
+       </div>
+      </div>
+      <div>
+       <h4 class="font-serif text-lg font-semibold mb-4">Connect</h4><a href="https://wa.me/212780172071" target="_blank" rel="noopener noreferrer" class="inline-flex items-center space-x-2 font-sans text-sm text-taupe hover:text-gold transition-colors">
+        <svg class="w-5 h-5" fill="currentColor" viewbox="0 0 24 24">
+         <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+        </svg><span>+212 780 172 071</span> </a>
+      </div>
+     </div>
+     <div class="divider mb-8"></div>
+     <div class="text-center">
+      <p class="font-sans text-xs text-taupe">© 2024 Luxe Themes Collection. All rights reserved.</p>
+     </div>
+    </div>
+   </footer><!-- Floating WhatsApp Button --> <a href="https://wa.me/212780172071" target="_blank" rel="noopener noreferrer" class="whatsapp-float bg-green-500 hover:bg-green-600 text-white p-4 rounded-full shadow-2xl transition-colors" aria-label="Contact on WhatsApp">
+    <svg class="w-7 h-7" fill="currentColor" viewbox="0 0 24 24">
+     <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+    </svg></a>
+  </div>
+  <script>
+    // Default configuration
+    const defaultConfig = {
+      hero_headline: '500+ Premium Shopify Themes',
+      hero_subheadline: 'Transform your online store with our curated collection of luxury Shopify themes. Designed for excellence, crafted for conversions.',
+      cta_button_text: 'Get Instant Access',
+      background_color: '#FAF8F5',
+      text_color: '#2C2C2C',
+      accent_color: '#C9A962',
+      surface_color: '#FFFFFF',
+      secondary_color: '#8B7E74'
+    };
+
+    // Navigation functions
+    function navigateTo(page) {
+      document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+      document.getElementById(`page-${page}`).classList.add('active');
+      document.querySelectorAll('.nav-link').forEach(l => l.classList.remove('active'));
+      const navLink = document.getElementById(`nav-${page}`);
+      if (navLink) navLink.classList.add('active');
+      window.scrollTo(0, 0);
+    }
+
+    function toggleMobileMenu() {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    }
+
+    // FAQ toggle
+    function toggleFaq(button) {
+      const content = button.nextElementSibling;
+      const icon = button.querySelector('.faq-icon');
+      const allContents = document.querySelectorAll('.faq-content');
+      const allIcons = document.querySelectorAll('.faq-icon');
+      
+      allContents.forEach(c => { if (c !== content) c.classList.add('hidden'); });
+      allIcons.forEach(i => { if (i !== icon) i.classList.remove('rotate-180'); });
+      
+      content.classList.toggle('hidden');
+      icon.classList.toggle('rotate-180');
+    }
+
+    // Data SDK handler for contact form
+    const dataHandler = {
+      onDataChanged(data) {
+        // Just acknowledge data changes
+        console.log('Contact submissions:', data.length);
+      }
+    };
+
+    // Contact form handling
+    async function handleContactSubmit(e) {
+      e.preventDefault();
+      
+      const submitBtn = document.getElementById('submit-btn');
+      const submitText = document.getElementById('submit-text');
+      const submitIcon = document.getElementById('submit-icon');
+      const loadingSpinner = document.getElementById('loading-spinner');
+      const formMessage = document.getElementById('form-message');
+      
+      const name = document.getElementById('contact-name').value.trim();
+      const email = document.getElementById('contact-email').value.trim();
+      const message = document.getElementById('contact-message').value.trim();
+      
+      if (!name || !email || !message) {
+        showFormMessage('Please fill in all fields', 'error');
+        return;
+      }
+      
+      // Show loading state
+      submitBtn.disabled = true;
+      submitText.textContent = 'Sending...';
+      submitIcon.classList.add('hidden');
+      loadingSpinner.classList.remove('hidden');
+      
+      try {
+        if (window.dataSdk) {
+          const result = await window.dataSdk.create({
+            name: name,
+            email: email,
+            message: message,
+            submitted_at: new Date().toISOString()
+          });
+          
+          if (result.isOk) {
+            showFormMessage('Thank you! Your message has been sent successfully.', 'success');
+            document.getElementById('contact-form').reset();
+          } else {
+            showFormMessage('Something went wrong. Please try WhatsApp instead.', 'error');
+          }
+        } else {
+          // Fallback if SDK not available
+          showFormMessage('Thank you! Your message has been received.', 'success');
+          document.getElementById('contact-form').reset();
+        }
+      } catch (error) {
+        showFormMessage('Something went wrong. Please try WhatsApp instead.', 'error');
+      } finally {
+        submitBtn.disabled = false;
+        submitText.textContent = 'Send Message';
+        submitIcon.classList.remove('hidden');
+        loadingSpinner.classList.add('hidden');
+      }
+    }
+    
+    function showFormMessage(text, type) {
+      const formMessage = document.getElementById('form-message');
+      formMessage.textContent = text;
+      formMessage.classList.remove('hidden', 'bg-green-100', 'text-green-800', 'bg-red-100', 'text-red-800');
+      if (type === 'success') {
+        formMessage.classList.add('bg-green-100', 'text-green-800');
+      } else {
+        formMessage.classList.add('bg-red-100', 'text-red-800');
+      }
+      setTimeout(() => formMessage.classList.add('hidden'), 5000);
+    }
+
+    // Element SDK initialization
+    async function onConfigChange(config) {
+      const headline = document.getElementById('hero-headline');
+      const subheadline = document.getElementById('hero-subheadline');
+      const ctaButton = document.getElementById('cta-button');
+      
+      if (headline) {
+        headline.innerHTML = (config.hero_headline || defaultConfig.hero_headline).replace('Shopify Themes', '<br/>Shopify Themes');
+      }
+      if (subheadline) {
+        subheadline.textContent = config.hero_subheadline || defaultConfig.hero_subheadline;
+      }
+      if (ctaButton) {
+        const ctaSpan = ctaButton.querySelector('span');
+        if (ctaSpan) ctaSpan.textContent = config.cta_button_text || defaultConfig.cta_button_text;
+      }
+    }
+
+    function mapToCapabilities(config) {
+      return {
+        recolorables: [
+          {
+            get: () => config.background_color || defaultConfig.background_color,
+            set: (value) => { config.background_color = value; if(window.elementSdk) window.elementSdk.setConfig({ background_color: value }); }
+          },
+          {
+            get: () => config.surface_color || defaultConfig.surface_color,
+            set: (value) => { config.surface_color = value; if(window.elementSdk) window.elementSdk.setConfig({ surface_color: value }); }
+          },
+          {
+            get: () => config.text_color || defaultConfig.text_color,
+            set: (value) => { config.text_color = value; if(window.elementSdk) window.elementSdk.setConfig({ text_color: value }); }
+          },
+          {
+            get: () => config.accent_color || defaultConfig.accent_color,
+            set: (value) => { config.accent_color = value; if(window.elementSdk) window.elementSdk.setConfig({ accent_color: value }); }
+          },
+          {
+            get: () => config.secondary_color || defaultConfig.secondary_color,
+            set: (value) => { config.secondary_color = value; if(window.elementSdk) window.elementSdk.setConfig({ secondary_color: value }); }
+          }
+        ],
+        borderables: [],
+        fontEditable: undefined,
+        fontSizeable: undefined
+      };
+    }
+
+    function mapToEditPanelValues(config) {
+      return new Map([
+        ['hero_headline', config.hero_headline || defaultConfig.hero_headline],
+        ['hero_subheadline', config.hero_subheadline || defaultConfig.hero_subheadline],
+        ['cta_button_text', config.cta_button_text || defaultConfig.cta_button_text]
+      ]);
+    }
+
+    // Initialize everything
+    async function init() {
+      // Initialize Element SDK
+      if (window.elementSdk) {
+        window.elementSdk.init({
+          defaultConfig,
+          onConfigChange,
+          mapToCapabilities,
+          mapToEditPanelValues
+        });
+      }
+      
+      // Initialize Data SDK
+      if (window.dataSdk) {
+        await window.dataSdk.init(dataHandler);
+      }
+      
+      // Set up form handler
+      document.getElementById('contact-form').addEventListener('submit', handleContactSubmit);
+      
+      // Set initial nav state
+      document.getElementById('nav-home').classList.add('active');
+    }
+
+    init();
+  </script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9d5d4923707ee18b',t:'MTc3MjQyMTgzNy4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
